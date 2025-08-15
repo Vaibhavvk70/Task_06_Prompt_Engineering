@@ -1,5 +1,5 @@
-# Task_06_Prompt_Engineering
-Task 06 Prompt Engineering by Vaibhav Korde
+# Task_05_Continued_Prompt_Engineering
+Task 05 continued Prompt Engineering by Vaibhav Korde
 
 # 🥍 Syracuse Women's Lacrosse Statistical Analysis – Week 2 (1 Aug 2025-15 Aug 2025)
 
